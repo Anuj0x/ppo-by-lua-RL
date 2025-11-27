@@ -67,5 +67,3 @@ To evaluate PPO on Pendulum Swingup task, run,
 
     lua ppo.lua --eval 10 ./log/pendulum_swingup/seed_0/models/1000.t7
   
-## References
-* John Schulman, Filip Wolski, Prafulla Dhariwal, Alec Radford, and Oleg Klimov. Proximal policy optimization algorithms. [Link](https://arxiv.org/abs/1707.06347).
